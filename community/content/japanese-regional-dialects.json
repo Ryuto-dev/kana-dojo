@@ -439,5 +439,12 @@
   "english": "sentence ending",
   "region": "Nagoya",
   "note": "Strong Nagoya marker. (Set 1)"
+  },
+  {
+    "dialect": "おおきに",
+    "standardJapanese": "ありがとう",
+    "english": "thank you",
+    "region": "Kansai",
+    "note": "Traditional gratitude expression. (Set 5)"
   }
 ]
